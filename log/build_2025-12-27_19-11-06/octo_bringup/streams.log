@@ -1,0 +1,16 @@
+[1.084s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/octo_bringup': PYTHONPATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/octo_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/octo_bringup/build --no-deps symlink_data
+[1.298s] running develop
+[1.442s] running egg_info
+[1.442s] writing octo_bringup.egg-info/PKG-INFO
+[1.442s] writing dependency_links to octo_bringup.egg-info/dependency_links.txt
+[1.443s] writing entry points to octo_bringup.egg-info/entry_points.txt
+[1.443s] writing requirements to octo_bringup.egg-info/requires.txt
+[1.443s] writing top-level names to octo_bringup.egg-info/top_level.txt
+[1.443s] reading manifest file 'octo_bringup.egg-info/SOURCES.txt'
+[1.443s] writing manifest file 'octo_bringup.egg-info/SOURCES.txt'
+[1.446s] running build_ext
+[1.446s] Creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup/lib/python3.10/site-packages/octo-bringup.egg-link (link to .)
+[1.447s] 
+[1.447s] Installed /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/octo_bringup
+[1.447s] running symlink_data
+[1.478s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/octo_bringup' returned '0': PYTHONPATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/octo_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/octo_bringup/build --no-deps symlink_data

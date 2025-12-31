@@ -1,0 +1,1 @@
+/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_grasp_plugin_ros/ament_cmake_environment_hooks/local_setup.zsh

@@ -1,0 +1,27 @@
+[1.137s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/octo_bringup': PYTHONPATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/octo_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/octo_bringup/build --no-deps symlink_data
+[1.349s] running develop
+[1.494s] running egg_info
+[1.495s] creating octo_bringup.egg-info
+[1.495s] writing octo_bringup.egg-info/PKG-INFO
+[1.495s] writing dependency_links to octo_bringup.egg-info/dependency_links.txt
+[1.495s] writing entry points to octo_bringup.egg-info/entry_points.txt
+[1.495s] writing requirements to octo_bringup.egg-info/requires.txt
+[1.495s] writing top-level names to octo_bringup.egg-info/top_level.txt
+[1.495s] writing manifest file 'octo_bringup.egg-info/SOURCES.txt'
+[1.496s] reading manifest file 'octo_bringup.egg-info/SOURCES.txt'
+[1.496s] writing manifest file 'octo_bringup.egg-info/SOURCES.txt'
+[1.498s] running build_ext
+[1.500s] Creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup/lib/python3.10/site-packages/octo-bringup.egg-link (link to .)
+[1.502s] 
+[1.502s] Installed /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/octo_bringup
+[1.502s] running symlink_data
+[1.502s] creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup/share/ament_index
+[1.503s] creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup/share/ament_index/resource_index
+[1.503s] creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup/share/ament_index/resource_index/packages
+[1.503s] symbolically linking /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/octo_bringup/resource/octo_bringup -> /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup/share/ament_index/resource_index/packages
+[1.503s] symbolically linking /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/octo_bringup/package.xml -> /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup/share/octo_bringup
+[1.503s] creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup/share/octo_bringup/launch
+[1.503s] symbolically linking /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/octo_bringup/launch/octomap.launch.py -> /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup/share/octo_bringup/launch
+[1.504s] creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup/share/octo_bringup/config
+[1.505s] creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup/share/octo_bringup/rviz
+[1.544s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/octo_bringup' returned '0': PYTHONPATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/octo_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/octo_bringup/build --no-deps symlink_data

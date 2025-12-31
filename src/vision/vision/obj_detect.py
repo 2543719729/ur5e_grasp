@@ -1,3 +1,6 @@
+import os
+from pathlib import Path
+
 import rclpy
 from rclpy.node import Node
 from sensor_msgs.msg import Image, CameraInfo
@@ -8,11 +11,38 @@ import numpy as np
 from ultralytics import YOLO
 from .tracker import Tracker
 
+try:
+    from ament_index_python.packages import get_package_share_directory
+except Exception:
+    get_package_share_directory = None
+
+
+def _resolve_default_model_path() -> str:
+    candidates: list[Path] = []
+
+    if get_package_share_directory is not None:
+        try:
+            share_dir = Path(get_package_share_directory("vision"))
+            candidates.append(share_dir / "yolov11" / "models" / "best.pt")
+        except Exception:
+            pass
+
+    # Fallback to repo relative path (works in editable/dev layouts)
+    here = Path(__file__).resolve()
+    candidates.append(here.parent / "yolov11" / "models" / "best.pt")
+
+    for candidate in candidates:
+        if candidate.is_file():
+            return str(candidate)
+
+    # return the first candidate as "expected default" for error messages
+    return str(candidates[0]) if candidates else "best.pt"
+
 
 class ObjDetect(Node):
     def __init__(self):
         super().__init__("obj_detect")
-        self.declare_parameter("model_path", "/home/nack/UR5e_Vision_Assemble/src/vision/vision/yolov11/models/best.pt")
+        self.declare_parameter("model_path", _resolve_default_model_path())
         self.declare_parameter("depth_topic", "/depth_registered/image_rect")
         self.declare_parameter("image_topic", "/color/image_raw")
         self.declare_parameter("cam_info_topic", "/color/camera_info")
@@ -20,9 +50,17 @@ class ObjDetect(Node):
         self.declare_parameter("publish_result", True)
 
         # 参数读取
-        model_path = self.get_parameter("model_path").value
+        model_path = str(self.get_parameter("model_path").value)
         self.view_img = self.get_parameter("view_image").value
         self.publish_result = self.get_parameter("publish_result").value
+
+        if not Path(model_path).is_file():
+            self.get_logger().error(
+                "model_path does not exist: '%s'. "
+                "Set it via --ros-args -p model_path:=/abs/path/to/best.pt",
+                model_path,
+            )
+            raise FileNotFoundError(model_path)
 
         # 模型加载
         self.model = YOLO(model_path)

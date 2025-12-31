@@ -1,0 +1,1 @@
+/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense2_camera_msgs/ament_cmake_core/realsense2_camera_msgsConfig-version.cmake

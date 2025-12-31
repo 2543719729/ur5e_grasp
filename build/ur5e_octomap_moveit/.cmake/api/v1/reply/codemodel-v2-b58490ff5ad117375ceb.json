@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-8ddd85a08641bae61058.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ur5e_octomap_moveit",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "octo_map_to_planning_scene_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-octo_map_to_planning_scene_node-Release-3517a14255ac5d95dd71.json",
+					"name" : "octo_map_to_planning_scene_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-a25ec099cd2591e1e55b.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur5e_octomap_moveit_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur5e_octomap_moveit_uninstall-Release-3a3484255d213a0785f8.json",
+					"name" : "ur5e_octomap_moveit_uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_octomap_moveit",
+		"source" : "/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/ur5e_octomap_moveit"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

@@ -1,0 +1,24 @@
+[0.309s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_octomap_moveit': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_octomap_moveit -- -j28 -l28
+[0.750s] Consolidate compiler generated dependencies of target octo_map_to_planning_scene_node
+[0.750s] [100%] Built target octo_map_to_planning_scene_node
+[0.767s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_octomap_moveit' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_octomap_moveit -- -j28 -l28
+[0.769s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_octomap_moveit': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_octomap_moveit
+[0.843s] -- Install configuration: "Release"
+[0.843s] -- Execute custom install script
+[0.843s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit/lib/ur5e_octomap_moveit/octo_map_to_planning_scene_node
+[0.843s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit/share/ament_index/resource_index/package_run_dependencies/ur5e_octomap_moveit
+[0.844s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit/share/ament_index/resource_index/parent_prefix_path/ur5e_octomap_moveit
+[0.844s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit/share/ur5e_octomap_moveit/environment/ament_prefix_path.sh
+[0.844s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit/share/ur5e_octomap_moveit/environment/ament_prefix_path.dsv
+[0.844s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit/share/ur5e_octomap_moveit/environment/path.sh
+[0.845s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit/share/ur5e_octomap_moveit/environment/path.dsv
+[0.845s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit/share/ur5e_octomap_moveit/local_setup.bash
+[0.845s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit/share/ur5e_octomap_moveit/local_setup.sh
+[0.845s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit/share/ur5e_octomap_moveit/local_setup.zsh
+[0.845s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit/share/ur5e_octomap_moveit/local_setup.dsv
+[0.845s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit/share/ur5e_octomap_moveit/package.dsv
+[0.868s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit/share/ament_index/resource_index/packages/ur5e_octomap_moveit
+[0.868s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit/share/ur5e_octomap_moveit/cmake/ur5e_octomap_moveitConfig.cmake
+[0.868s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit/share/ur5e_octomap_moveit/cmake/ur5e_octomap_moveitConfig-version.cmake
+[0.869s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit/share/ur5e_octomap_moveit/package.xml
+[0.900s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_octomap_moveit' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_octomap_moveit

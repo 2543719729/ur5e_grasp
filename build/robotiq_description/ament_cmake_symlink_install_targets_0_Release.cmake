@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/robotiq_description/test_gripper_in_gazebo" "TARGETS" "test_gripper_in_gazebo" "DESTINATION" "lib/robotiq_description")

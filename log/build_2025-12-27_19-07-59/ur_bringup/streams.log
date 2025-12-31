@@ -1,0 +1,28 @@
+[1.123s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur_bringup': PYTHONPATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur_bringup/build --no-deps symlink_data
+[1.334s] running develop
+[1.482s] running egg_info
+[1.482s] creating ur_bringup.egg-info
+[1.482s] writing ur_bringup.egg-info/PKG-INFO
+[1.482s] writing dependency_links to ur_bringup.egg-info/dependency_links.txt
+[1.483s] writing entry points to ur_bringup.egg-info/entry_points.txt
+[1.484s] writing requirements to ur_bringup.egg-info/requires.txt
+[1.484s] writing top-level names to ur_bringup.egg-info/top_level.txt
+[1.484s] writing manifest file 'ur_bringup.egg-info/SOURCES.txt'
+[1.484s] reading manifest file 'ur_bringup.egg-info/SOURCES.txt'
+[1.485s] writing manifest file 'ur_bringup.egg-info/SOURCES.txt'
+[1.487s] running build_ext
+[1.487s] Creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur_bringup/lib/python3.10/site-packages/ur-bringup.egg-link (link to .)
+[1.488s] 
+[1.488s] Installed /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur_bringup
+[1.488s] running symlink_data
+[1.489s] creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur_bringup/share/ament_index
+[1.489s] creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur_bringup/share/ament_index/resource_index
+[1.489s] creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur_bringup/share/ament_index/resource_index/packages
+[1.490s] symbolically linking /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur_bringup/resource/ur_bringup -> /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur_bringup/share/ament_index/resource_index/packages
+[1.490s] symbolically linking /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur_bringup/package.xml -> /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur_bringup/share/ur_bringup
+[1.491s] creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur_bringup/share/ur_bringup/launch
+[1.491s] symbolically linking /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur_bringup/launch/simulation.launch.py -> /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur_bringup/share/ur_bringup/launch
+[1.491s] symbolically linking /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur_bringup/launch/start_grasp.launch.py -> /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur_bringup/share/ur_bringup/launch
+[1.492s] creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur_bringup/share/ur_bringup/config
+[1.492s] creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur_bringup/share/ur_bringup/rviz
+[1.513s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur_bringup' returned '0': PYTHONPATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur_bringup/build --no-deps symlink_data

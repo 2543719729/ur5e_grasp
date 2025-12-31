@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-dde2aa382a2dc5a918cd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.2"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "gazebo_version_helpers",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "gazebo_version_helpers::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gazebo_version_helpers-Release-13105010e478520f9ee4.json",
+					"name" : "gazebo_version_helpers",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gazebo_version_helpers_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gazebo_version_helpers_uninstall-Release-72de5eb0ff2e8e62c9d5.json",
+					"name" : "gazebo_version_helpers_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-fbd597a798c5906007c2.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_version_helpers",
+		"source" : "/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/sim_models/gazebo_version_helpers"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

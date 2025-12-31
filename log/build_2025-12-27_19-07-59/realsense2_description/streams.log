@@ -1,0 +1,68 @@
+[0.416s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense2_description': AMENT_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/sim_models/realsense-ros/realsense2_description -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description
+[0.826s] -- The C compiler identification is GNU 11.4.0
+[2.375s] -- The CXX compiler identification is GNU 11.4.0
+[3.547s] -- Detecting C compiler ABI info
+[4.019s] -- Detecting C compiler ABI info - done
+[4.027s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.027s] -- Detecting C compile features
+[4.027s] -- Detecting C compile features - done
+[4.030s] -- Detecting CXX compiler ABI info
+[4.419s] -- Detecting CXX compiler ABI info - done
+[4.426s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.427s] -- Detecting CXX compile features
+[4.427s] -- Detecting CXX compile features - done
+[4.430s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.577s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.632s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.712s] -- Configuring done
+[4.715s] -- Generating done
+[4.718s] -- Build files have been written to: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense2_description
+[4.723s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense2_description' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/sim_models/realsense-ros/realsense2_description -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description
+[4.724s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense2_description': AMENT_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense2_description -- -j28 -l28
+[4.764s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense2_description' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense2_description -- -j28 -l28
+[4.765s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense2_description': AMENT_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense2_description
+[4.771s] -- Install configuration: "Release"
+[4.771s] -- Execute custom install script
+[4.772s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/launch/gazebo.launch.py
+[4.780s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/launch/launch_utils.py
+[4.788s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/launch/view_model.launch.py
+[4.795s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/meshes/d415.stl
+[4.804s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/meshes/d435.dae
+[4.812s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/meshes/d455.stl
+[4.820s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/meshes/l515.dae
+[4.827s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/meshes/plug.stl
+[4.834s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/meshes/plug_collision.stl
+[4.842s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/rviz/urdf.rviz
+[4.849s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/urdf/_d415.urdf.xacro
+[4.856s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/urdf/_d435.gazebo.xacro
+[4.863s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/urdf/_d435.urdf.xacro
+[4.874s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/urdf/_d435i.urdf.xacro
+[4.881s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/urdf/_d435i_imu_modules.urdf.xacro
+[4.889s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/urdf/_d455.urdf.xacro
+[4.896s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/urdf/_materials.urdf.xacro
+[4.903s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/urdf/_r410.urdf.xacro
+[4.915s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/urdf/_r430.urdf.xacro
+[4.927s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/urdf/_usb_plug.urdf.xacro
+[4.934s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/urdf/test_d415_camera.urdf.xacro
+[4.941s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/urdf/test_d435_camera.urdf.xacro
+[4.948s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/urdf/test_d435_multiple_cameras.urdf.xacro
+[4.957s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/urdf/test_d435i_camera.urdf.xacro
+[4.964s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/urdf/test_d455_camera.urdf.xacro
+[4.972s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/urdf/test_r410_camera.urdf.xacro
+[4.978s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/urdf/test_r430_camera.urdf.xacro
+[4.986s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/ament_index/resource_index/package_run_dependencies/realsense2_description
+[4.993s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/ament_index/resource_index/parent_prefix_path/realsense2_description
+[5.000s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/environment/ament_prefix_path.sh
+[5.007s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/environment/ament_prefix_path.dsv
+[5.018s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/environment/path.sh
+[5.026s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/environment/path.dsv
+[5.034s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/local_setup.bash
+[5.041s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/local_setup.sh
+[5.052s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/local_setup.zsh
+[5.059s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/local_setup.dsv
+[5.067s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/package.dsv
+[5.075s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/ament_index/resource_index/packages/realsense2_description
+[5.083s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/cmake/realsense2_descriptionConfig.cmake
+[5.090s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/cmake/realsense2_descriptionConfig-version.cmake
+[5.097s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description/share/realsense2_description/package.xml
+[5.107s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense2_description' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense2_description

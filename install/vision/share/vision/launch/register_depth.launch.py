@@ -1,0 +1,1 @@
+/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/vision/launch/register_depth.launch.py

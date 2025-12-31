@@ -1,0 +1,207 @@
+[0.264s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_grasp_plugin': AMENT_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers LD_LIBRARY_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/sim_models/gazebo_grasp_plugin -DCMAKE_BUILD_TYPE=Release -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin
+[0.597s] -- The C compiler identification is GNU 11.4.0
+[1.711s] -- The CXX compiler identification is GNU 11.4.0
+[2.466s] -- Detecting C compiler ABI info
+[2.709s] -- Detecting C compiler ABI info - done
+[2.716s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.716s] -- Detecting C compile features
+[2.716s] -- Detecting C compile features - done
+[2.719s] -- Detecting CXX compiler ABI info
+[2.948s] -- Detecting CXX compiler ABI info - done
+[2.955s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.956s] -- Detecting CXX compile features
+[2.956s] -- Detecting CXX compile features - done
+[2.959s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.097s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.189s] -- Found gazebo_dev: 3.9.0 (/opt/ros/humble/share/gazebo_dev/cmake)
+[3.195s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[3.198s] -- Checking for module 'bullet>=2.82'
+[3.207s] --   Found bullet, version 3.05
+[3.406s] -- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") 
+[3.450s] -- Found assimp: /usr/include (found version "5.2.0") 
+[3.462s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[4.691s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+[8.213s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[8.217s] -- Looking for ignition-math6 -- found version 6.15.1
+[8.223s] -- Searching for dependencies of ignition-math6
+[8.225s] -- Looking for OGRE...
+[8.226s] -- OGRE_PREFIX_WATCH changed.
+[8.231s] -- Checking for module 'OGRE'
+[8.243s] --   Found OGRE, version 1.9.0
+[8.273s] -- Found Ogre Ghadamon (1.9.0)
+[10.528s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[10.538s] -- Looking for OGRE_Paging...
+[13.965s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[13.965s] -- Looking for OGRE_Terrain...
+[15.806s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[15.806s] -- Looking for OGRE_Property...
+[16.938s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[16.939s] -- Looking for OGRE_RTShaderSystem...
+[18.296s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[18.296s] -- Looking for OGRE_Volume...
+[19.453s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[19.453s] -- Looking for OGRE_Overlay...
+[20.567s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[78.280s] -- Looking for ignition-math6 -- found version 6.15.1
+[78.282s] -- Looking for ignition-transport8 -- found version 8.2.1
+[78.283s] -- Searching for dependencies of ignition-transport8
+[81.967s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[85.064s] -- Checking for module 'uuid'
+[85.076s] --   Found uuid, version 2.37.2
+[85.107s] -- Found UUID: TRUE  
+[85.109s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[85.109s] -- Searching for dependencies of ignition-msgs5
+[89.232s] -- Looking for ignition-math6 -- found version 6.15.1
+[89.239s] -- Checking for module 'tinyxml2'
+[89.252s] --   Found tinyxml2, version 9.0.0
+[89.283s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[89.285s] -- Looking for ignition-common3 -- found version 3.14.0
+[89.286s] -- Searching for dependencies of ignition-common3
+[89.381s] -- Looking for dlfcn.h - found
+[89.468s] -- Looking for libdl - found
+[89.469s] -- Found DL: TRUE  
+[89.661s] -- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") 
+[89.662s] -- Searching for <ignition-common3> component [graphics]
+[89.664s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[89.664s] -- Searching for dependencies of ignition-common3-graphics
+[89.664s] -- Looking for ignition-math6 -- found version 6.15.1
+[89.667s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[89.667s] -- Searching for dependencies of ignition-fuel_tools4
+[93.620s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[93.628s] -- Checking for module 'jsoncpp'
+[93.639s] --   Found jsoncpp, version 1.9.5
+[93.676s] -- Found JSONCPP: TRUE  
+[93.681s] -- Checking for module 'libzip'
+[93.692s] --   Found libzip, version 1.7.3
+[93.723s] -- Found ZIP: TRUE  
+[93.724s] -- Looking for ignition-common3 -- found version 3.14.0
+[93.724s] -- Looking for ignition-math6 -- found version 6.15.1
+[93.725s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[93.727s] -- Gazebo version: 11.14
+[93.728s] -- Checking for module 'tbb'
+[93.739s] --   Found tbb, version 2021.5.0
+[93.769s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[93.999s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[94.004s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[94.014s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[94.025s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[94.042s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[94.193s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[94.195s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[98.088s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[102.256s] -- Found FastRTPS: /opt/ros/humble/include  
+[110.385s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[110.394s] -- Found Threads: TRUE  
+[110.441s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[110.452s] -- Found gazebo_version_helpers: 0.0.0 (/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/gazebo_version_helpers/cmake)
+[110.464s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[110.532s] -- Configuring done
+[110.590s] -- Generating done
+[110.592s] CMake Warning:
+[110.592s]   Manually-specified variables were not used by the project:
+[110.592s] 
+[110.592s]     CATKIN_INSTALL_INTO_PREFIX_ROOT
+[110.592s]     CATKIN_SYMLINK_INSTALL
+[110.592s] 
+[110.592s] 
+[110.596s] -- Build files have been written to: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_grasp_plugin
+[110.607s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_grasp_plugin' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers LD_LIBRARY_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/sim_models/gazebo_grasp_plugin -DCMAKE_BUILD_TYPE=Release -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin
+[110.609s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_grasp_plugin': AMENT_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers LD_LIBRARY_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_grasp_plugin -- -j28 -l28
+[110.688s] [ 16%] Running cpp protocol buffer compiler on msgs/grasp_event.proto
+[110.720s] [ 33%] Building CXX object CMakeFiles/gazebo_grasp_msgs.dir/grasp_event.pb.cc.o
+[111.532s] [ 50%] Linking CXX shared library libgazebo_grasp_msgs.so
+[111.750s] Moving protobuf headers to msgs directory
+[111.772s] [ 50%] Built target gazebo_grasp_msgs
+[111.791s] [ 66%] Building CXX object CMakeFiles/gazebo_grasp_fix.dir/src/GazeboGraspFix.cpp.o
+[111.791s] [ 83%] Building CXX object CMakeFiles/gazebo_grasp_fix.dir/src/GazeboGraspGripper.cpp.o
+[114.346s] In file included from /usr/include/boost/bind.hpp:30,
+[114.346s]                  from /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/sim_models/gazebo_grasp_plugin/src/GazeboGraspFix.cpp:1:
+[114.346s] /usr/include/boost/bind.hpp:36:1: note: ‘#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.’
+[114.346s]    36 | BOOST_PRAGMA_MESSAGE(
+[114.346s]       | ^~~~~~~~~~~~~~~~~~~~
+[114.351s] In file included from /usr/include/boost/bind.hpp:30,
+[114.351s]                  from /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/sim_models/gazebo_grasp_plugin/src/GazeboGraspGripper.cpp:1:
+[114.352s] /usr/include/boost/bind.hpp:36:1: note: ‘#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.’
+[114.352s]    36 | BOOST_PRAGMA_MESSAGE(
+[114.352s]       | ^~~~~~~~~~~~~~~~~~~~
+[122.201s] /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/sim_models/gazebo_grasp_plugin/src/GazeboGraspFix.cpp: In member function ‘void gazebo::GazeboGraspFix::OnUpdate()’:
+[122.201s] /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/sim_models/gazebo_grasp_plugin/src/GazeboGraspFix.cpp:665:39: warning: implicitly-declared ‘gazebo::GazeboGraspFix::CollidingPoint& gazebo::GazeboGraspFix::CollidingPoint::operator=(const gazebo::GazeboGraspFix::CollidingPoint&)’ is deprecated [-Wdeprecated-copy]
+[122.201s]   665 |         attGripConts[collidingLink] = collidingPoint;
+[122.201s]       |                                       ^~~~~~~~~~~~~~
+[122.201s] /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/sim_models/gazebo_grasp_plugin/src/GazeboGraspFix.cpp:399:5: note: because ‘gazebo::GazeboGraspFix::CollidingPoint’ has user-provided ‘gazebo::GazeboGraspFix::CollidingPoint::CollidingPoint(const gazebo::GazeboGraspFix::CollidingPoint&)’
+[122.201s]   399 |     CollidingPoint(const CollidingPoint &o):
+[122.201s]       |     ^~~~~~~~~~~~~~
+[122.214s] /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/sim_models/gazebo_grasp_plugin/src/GazeboGraspFix.cpp: In member function ‘void gazebo::GazeboGraspFix::OnContact(ConstContactsPtr&)’:
+[122.214s] /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/sim_models/gazebo_grasp_plugin/src/GazeboGraspFix.cpp:908:25: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<ignition::math::v6::Vector3<double> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+[122.214s]   908 |       for (int k = 0; k < force.size(); ++k)
+[122.214s]       |                       ~~^~~~~~~~~~~~~~
+[131.247s] [100%] Linking CXX shared library libgazebo_grasp_fix.so
+[131.865s] [100%] Built target gazebo_grasp_fix
+[132.430s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_grasp_plugin' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers LD_LIBRARY_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_grasp_plugin -- -j28 -l28
+[132.433s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_grasp_plugin': AMENT_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers LD_LIBRARY_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_grasp_plugin
+[132.439s] -- Install configuration: "Release"
+[132.439s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/lib/libgazebo_grasp_fix.so
+[132.440s] -- Set runtime path of "/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/lib/libgazebo_grasp_fix.so" to ""
+[132.440s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/lib/libgazebo_grasp_msgs.so
+[132.441s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include
+[132.442s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin
+[132.442s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/GazeboGraspFix.h
+[132.443s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/GazeboGraspGripper.h
+[132.443s] -- Up-to-date: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin
+[132.443s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/ament_cmake_package_templates
+[132.443s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/msgs
+[132.444s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/msgs/grasp_event.pb.h
+[132.444s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/ament_cmake_export_include_directories
+[132.444s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/ament_cmake_export_dependencies
+[132.444s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/.cmake
+[132.444s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/.cmake/api
+[132.444s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/.cmake/api/v1
+[132.444s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/.cmake/api/v1/reply
+[132.444s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/.cmake/api/v1/query
+[132.444s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/.cmake/api/v1/query/client-colcon-cmake
+[132.445s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/grasp_event.pb.h
+[132.445s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/ament_cmake_uninstall_target
+[132.446s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/ament_cmake_index
+[132.446s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/ament_cmake_index/share
+[132.446s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/ament_cmake_index/share/ament_index
+[132.446s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/ament_cmake_index/share/ament_index/resource_index
+[132.447s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies
+[132.447s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path
+[132.448s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/ament_cmake_index/share/ament_index/resource_index/packages
+[132.448s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/CMakeFiles
+[132.449s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/CMakeFiles/gazebo_grasp_plugin_uninstall.dir
+[132.449s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/CMakeFiles/uninstall.dir
+[132.449s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/CMakeFiles/gazebo_grasp_msgs.dir
+[132.449s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/CMakeFiles/3.22.1
+[132.449s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/CMakeFiles/3.22.1/CompilerIdCXX
+[132.450s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/CMakeFiles/3.22.1/CompilerIdCXX/tmp
+[132.450s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/CMakeFiles/3.22.1/CompilerIdC
+[132.450s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/CMakeFiles/3.22.1/CompilerIdC/tmp
+[132.450s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/CMakeFiles/gazebo_grasp_fix.dir
+[132.450s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/CMakeFiles/gazebo_grasp_fix.dir/src
+[132.450s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/CMakeFiles/CMakeTmp
+[132.450s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/ament_cmake_export_libraries
+[132.450s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/ament_cmake_core
+[132.451s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/ament_cmake_core/stamps
+[132.451s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/include/gazebo_grasp_plugin/ament_cmake_environment_hooks
+[132.451s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/gazebo_grasp_plugin/environment/library_path.sh
+[132.451s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/gazebo_grasp_plugin/environment/library_path.dsv
+[132.451s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/ament_index/resource_index/package_run_dependencies/gazebo_grasp_plugin
+[132.452s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/ament_index/resource_index/parent_prefix_path/gazebo_grasp_plugin
+[132.453s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/gazebo_grasp_plugin/environment/ament_prefix_path.sh
+[132.453s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/gazebo_grasp_plugin/environment/ament_prefix_path.dsv
+[132.453s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/gazebo_grasp_plugin/environment/path.sh
+[132.453s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/gazebo_grasp_plugin/environment/path.dsv
+[132.454s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/gazebo_grasp_plugin/local_setup.bash
+[132.454s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/gazebo_grasp_plugin/local_setup.sh
+[132.454s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/gazebo_grasp_plugin/local_setup.zsh
+[132.454s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/gazebo_grasp_plugin/local_setup.dsv
+[132.454s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/gazebo_grasp_plugin/package.dsv
+[132.454s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/ament_index/resource_index/packages/gazebo_grasp_plugin
+[132.454s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/gazebo_grasp_plugin/cmake/ament_cmake_export_include_directories-extras.cmake
+[132.454s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/gazebo_grasp_plugin/cmake/ament_cmake_export_libraries-extras.cmake
+[132.454s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/gazebo_grasp_plugin/cmake/ament_cmake_export_dependencies-extras.cmake
+[132.455s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/gazebo_grasp_plugin/cmake/gazebo_grasp_pluginConfig.cmake
+[132.455s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/gazebo_grasp_plugin/cmake/gazebo_grasp_pluginConfig-version.cmake
+[132.458s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin/share/gazebo_grasp_plugin/package.xml
+[132.458s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_grasp_plugin' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers LD_LIBRARY_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_grasp_plugin

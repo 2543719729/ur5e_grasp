@@ -1,0 +1,1 @@
+/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_gripper_description/ament_cmake_core/ur5e_gripper_descriptionConfig.cmake

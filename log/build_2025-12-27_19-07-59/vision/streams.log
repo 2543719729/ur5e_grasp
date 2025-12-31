@@ -1,0 +1,34 @@
+[1.125s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/vision': PYTHONPATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/vision/build --no-deps symlink_data
+[1.343s] running develop
+[1.481s] running egg_info
+[1.481s] creating vision.egg-info
+[1.481s] writing vision.egg-info/PKG-INFO
+[1.481s] writing dependency_links to vision.egg-info/dependency_links.txt
+[1.482s] writing entry points to vision.egg-info/entry_points.txt
+[1.482s] writing requirements to vision.egg-info/requires.txt
+[1.482s] writing top-level names to vision.egg-info/top_level.txt
+[1.482s] writing manifest file 'vision.egg-info/SOURCES.txt'
+[1.486s] package init file 'vision/yolov11/models/__init__.py' not found (or not a regular file)
+[1.487s] reading manifest file 'vision.egg-info/SOURCES.txt'
+[1.488s] writing manifest file 'vision.egg-info/SOURCES.txt'
+[1.490s] running build_ext
+[1.490s] Creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision/lib/python3.10/site-packages/vision.egg-link (link to .)
+[1.490s] Installing det_tf script to /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision/lib/vision
+[1.491s] Installing obj_detect script to /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision/lib/vision
+[1.492s] Installing obj_seg script to /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision/lib/vision
+[1.492s] Installing point_cloud_processor script to /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision/lib/vision
+[1.492s] Installing record script to /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision/lib/vision
+[1.492s] 
+[1.492s] Installed /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/vision
+[1.492s] running symlink_data
+[1.492s] creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision/share/ament_index
+[1.492s] creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision/share/ament_index/resource_index
+[1.492s] creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision/share/ament_index/resource_index/packages
+[1.492s] symbolically linking /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/vision/resource/vision -> /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision/share/ament_index/resource_index/packages
+[1.492s] symbolically linking /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/vision/package.xml -> /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision/share/vision
+[1.492s] creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision/share/vision/launch
+[1.492s] symbolically linking /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/vision/launch/seg_and_det.launch.py -> /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision/share/vision/launch
+[1.492s] symbolically linking /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/vision/launch/register_depth.launch.py -> /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision/share/vision/launch
+[1.493s] creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision/share/vision/rviz
+[1.493s] symbolically linking /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/vision/rviz/depth_register.rviz -> /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision/share/vision/rviz
+[1.536s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/vision' returned '0': PYTHONPATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/vision/build --no-deps symlink_data

@@ -1,0 +1,1 @@
+/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/robotiq_moveit_config/ament_cmake_environment_hooks/local_setup.sh

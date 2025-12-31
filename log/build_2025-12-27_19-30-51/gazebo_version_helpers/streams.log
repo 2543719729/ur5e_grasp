@@ -1,0 +1,95 @@
+[0.054s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_version_helpers': CMAKE_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_moveit_config:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/robotiq_moveit_config:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/robotiq_description:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur_bringup:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup:/opt/ros/humble:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin_ros:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers /usr/bin/cmake /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/sim_models/gazebo_version_helpers -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers
+[0.736s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.736s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.736s] -- Found gazebo_ros_pkgs: 3.9.0 (/opt/ros/humble/share/gazebo_ros_pkgs/cmake)
+[0.736s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.736s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.736s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.736s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.737s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.739s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.739s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.739s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[10.683s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[10.788s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[10.826s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[10.829s] -- Looking for ignition-math6 -- found version 6.15.1
+[10.842s] -- Searching for dependencies of ignition-math6
+[10.843s] -- Looking for OGRE...
+[10.846s] -- Found Ogre Ghadamon (1.9.0)
+[10.847s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[10.855s] -- Looking for OGRE_Paging...
+[10.855s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[10.855s] -- Looking for OGRE_Terrain...
+[10.856s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[10.856s] -- Looking for OGRE_Property...
+[10.856s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[10.856s] -- Looking for OGRE_RTShaderSystem...
+[10.856s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[10.856s] -- Looking for OGRE_Volume...
+[10.856s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[10.856s] -- Looking for OGRE_Overlay...
+[10.856s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[58.088s] -- Looking for ignition-math6 -- found version 6.15.1
+[58.090s] -- Looking for ignition-transport8 -- found version 8.2.1
+[58.091s] -- Searching for dependencies of ignition-transport8
+[62.090s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[62.201s] -- Checking for module 'uuid'
+[62.216s] --   Found uuid, version 2.37.2
+[62.250s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[62.250s] -- Searching for dependencies of ignition-msgs5
+[66.351s] -- Looking for ignition-math6 -- found version 6.15.1
+[66.426s] -- Checking for module 'tinyxml2'
+[66.439s] --   Found tinyxml2, version 9.0.0
+[66.471s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[66.473s] -- Looking for ignition-common3 -- found version 3.14.0
+[66.473s] -- Searching for dependencies of ignition-common3
+[66.473s] -- Looking for dlfcn.h - found
+[66.473s] -- Looking for libdl - found
+[66.712s] -- Searching for <ignition-common3> component [graphics]
+[66.713s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[66.713s] -- Searching for dependencies of ignition-common3-graphics
+[66.714s] -- Looking for ignition-math6 -- found version 6.15.1
+[66.716s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[66.717s] -- Searching for dependencies of ignition-fuel_tools4
+[70.765s] -- Checking for module 'jsoncpp'
+[70.778s] --   Found jsoncpp, version 1.9.5
+[70.811s] -- Checking for module 'libzip'
+[70.825s] --   Found libzip, version 1.7.3
+[70.860s] -- Looking for ignition-common3 -- found version 3.14.0
+[70.860s] -- Looking for ignition-math6 -- found version 6.15.1
+[70.860s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[70.941s] -- Configuring done
+[70.992s] -- Generating done
+[70.995s] -- Build files have been written to: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_version_helpers
+[71.005s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_version_helpers' returned '0': CMAKE_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_moveit_config:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/robotiq_moveit_config:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/robotiq_description:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur_bringup:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup:/opt/ros/humble:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin_ros:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers /usr/bin/cmake /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/sim_models/gazebo_version_helpers -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers
+[71.007s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_version_helpers': CMAKE_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_moveit_config:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/robotiq_moveit_config:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/robotiq_description:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur_bringup:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup:/opt/ros/humble:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin_ros:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers /usr/bin/cmake --build /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_version_helpers -- -j28 -l28
+[71.080s] [35m[1mConsolidate compiler generated dependencies of target gazebo_version_helpers[0m
+[71.164s] [100%] Built target gazebo_version_helpers
+[71.175s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_version_helpers' returned '0': CMAKE_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_moveit_config:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/robotiq_moveit_config:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/robotiq_description:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur_bringup:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup:/opt/ros/humble:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin_ros:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers /usr/bin/cmake --build /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_version_helpers -- -j28 -l28
+[71.179s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_version_helpers': CMAKE_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_moveit_config:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/robotiq_moveit_config:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/robotiq_description:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur_bringup:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup:/opt/ros/humble:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin_ros:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers /usr/bin/cmake --install /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_version_helpers
+[71.185s] -- Install configuration: "Release"
+[71.185s] -- Execute custom install script
+[71.186s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/lib/libgazebo_version_helpers.so
+[71.186s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/include/gazebo_version_helpers/GazeboVersionHelpers.h
+[71.186s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/gazebo_version_helpers/environment/library_path.sh
+[71.187s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/gazebo_version_helpers/environment/library_path.dsv
+[71.187s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/ament_index/resource_index/package_run_dependencies/gazebo_version_helpers
+[71.187s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/ament_index/resource_index/parent_prefix_path/gazebo_version_helpers
+[71.187s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/gazebo_version_helpers/environment/ament_prefix_path.sh
+[71.188s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/gazebo_version_helpers/environment/ament_prefix_path.dsv
+[71.188s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/gazebo_version_helpers/environment/path.sh
+[71.188s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/gazebo_version_helpers/environment/path.dsv
+[71.188s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/gazebo_version_helpers/local_setup.bash
+[71.189s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/gazebo_version_helpers/local_setup.sh
+[71.189s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/gazebo_version_helpers/local_setup.zsh
+[71.189s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/gazebo_version_helpers/local_setup.dsv
+[71.189s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/gazebo_version_helpers/package.dsv
+[71.199s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/ament_index/resource_index/packages/gazebo_version_helpers
+[71.199s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/gazebo_version_helpers/cmake/ament_cmake_export_include_directories-extras.cmake
+[71.200s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/gazebo_version_helpers/cmake/ament_cmake_export_libraries-extras.cmake
+[71.200s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/gazebo_version_helpers/cmake/ament_cmake_export_dependencies-extras.cmake
+[71.200s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/gazebo_version_helpers/cmake/gazebo_version_helpersConfig.cmake
+[71.200s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/gazebo_version_helpers/cmake/gazebo_version_helpersConfig-version.cmake
+[71.200s] -- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers/share/gazebo_version_helpers/package.xml
+[71.203s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_version_helpers' returned '0': CMAKE_PREFIX_PATH=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_octomap_moveit:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_moveit_config:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/robotiq_moveit_config:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/robotiq_description:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/vision:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur_bringup:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup:/opt/ros/humble:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_description:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense2_camera_msgs:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin_ros:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_grasp_plugin:/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/gazebo_version_helpers /usr/bin/cmake --install /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_version_helpers

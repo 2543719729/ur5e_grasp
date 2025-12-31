@@ -1,0 +1,146 @@
+[0.050s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense_gazebo_plugin': /usr/bin/cmake /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/sim_models/realsense_gazebo_plugin -DCMAKE_BUILD_TYPE=Release -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin
+[0.799s] -- The C compiler identification is GNU 11.4.0
+[2.155s] -- The CXX compiler identification is GNU 11.4.0
+[3.742s] -- Detecting C compiler ABI info
+[4.157s] -- Detecting C compiler ABI info - done
+[4.163s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.164s] -- Detecting C compile features
+[4.164s] -- Detecting C compile features - done
+[4.168s] -- Detecting CXX compiler ABI info
+[4.454s] -- Detecting CXX compiler ABI info - done
+[4.461s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.465s] -- Detecting CXX compile features
+[4.466s] -- Detecting CXX compile features - done
+[4.481s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.625s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.753s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[5.337s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[5.338s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[5.349s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[5.368s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.393s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.598s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[5.601s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[8.784s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[11.239s] -- Found FastRTPS: /opt/ros/humble/include  
+[17.347s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[17.354s] -- Looking for pthread.h
+[17.632s] -- Looking for pthread.h - found
+[17.632s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[17.927s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[17.928s] -- Found Threads: TRUE  
+[17.986s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[17.999s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[18.000s] -- Checking for module 'bullet>=2.82'
+[18.011s] --   Found bullet, version 3.05
+[18.202s] -- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") 
+[18.253s] -- Found assimp: /usr/include (found version "5.2.0") 
+[18.273s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[18.298s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+[19.109s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[19.116s] -- Looking for ignition-math6 -- found version 6.15.1
+[19.127s] -- Searching for dependencies of ignition-math6
+[19.130s] -- Looking for OGRE...
+[19.130s] -- OGRE_PREFIX_WATCH changed.
+[19.135s] -- Checking for module 'OGRE'
+[19.145s] --   Found OGRE, version 1.9.0
+[19.177s] -- Found Ogre Ghadamon (1.9.0)
+[21.013s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[21.022s] -- Looking for OGRE_Paging...
+[22.428s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[22.428s] -- Looking for OGRE_Terrain...
+[23.703s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[23.703s] -- Looking for OGRE_Property...
+[25.145s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[25.145s] -- Looking for OGRE_RTShaderSystem...
+[26.126s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[26.126s] -- Looking for OGRE_Volume...
+[27.052s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[27.052s] -- Looking for OGRE_Overlay...
+[28.500s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[59.301s] -- Looking for ignition-math6 -- found version 6.15.1
+[59.311s] -- Looking for ignition-transport8 -- found version 8.2.1
+[59.312s] -- Searching for dependencies of ignition-transport8
+[61.084s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[62.527s] -- Checking for module 'uuid'
+[62.537s] --   Found uuid, version 2.37.2
+[62.570s] -- Found UUID: TRUE  
+[62.572s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[62.572s] -- Searching for dependencies of ignition-msgs5
+[63.994s] -- Looking for ignition-math6 -- found version 6.15.1
+[64.000s] -- Checking for module 'tinyxml2'
+[64.013s] --   Found tinyxml2, version 9.0.0
+[64.041s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[64.044s] -- Looking for ignition-common3 -- found version 3.14.0
+[64.044s] -- Searching for dependencies of ignition-common3
+[64.102s] -- Looking for dlfcn.h - found
+[64.208s] -- Looking for libdl - found
+[64.209s] -- Found DL: TRUE  
+[64.362s] -- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") 
+[64.365s] -- Searching for <ignition-common3> component [graphics]
+[64.369s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[64.370s] -- Searching for dependencies of ignition-common3-graphics
+[64.370s] -- Looking for ignition-math6 -- found version 6.15.1
+[64.375s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[64.376s] -- Searching for dependencies of ignition-fuel_tools4
+[66.268s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[66.282s] -- Checking for module 'jsoncpp'
+[66.295s] --   Found jsoncpp, version 1.9.5
+[66.322s] -- Found JSONCPP: TRUE  
+[66.328s] -- Checking for module 'libzip'
+[66.339s] --   Found libzip, version 1.7.3
+[66.367s] -- Found ZIP: TRUE  
+[66.367s] -- Looking for ignition-common3 -- found version 3.14.0
+[66.367s] -- Looking for ignition-math6 -- found version 6.15.1
+[66.368s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[66.374s] -- Gazebo version: 11.14
+[66.375s] -- Checking for module 'tbb'
+[66.386s] --   Found tbb, version 2021.5.0
+[66.418s] -- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)
+[69.381s] -- Found camera_info_manager: 3.1.12 (/opt/ros/humble/share/camera_info_manager/cmake)
+[69.402s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[69.466s] -- Configuring done
+[69.538s] -- Generating done
+[69.540s] CMake Warning:
+[69.540s]   Manually-specified variables were not used by the project:
+[69.540s] 
+[69.540s]     CATKIN_INSTALL_INTO_PREFIX_ROOT
+[69.540s]     CATKIN_SYMLINK_INSTALL
+[69.540s] 
+[69.540s] 
+[69.544s] -- Build files have been written to: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense_gazebo_plugin
+[69.555s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense_gazebo_plugin' returned '0': /usr/bin/cmake /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/sim_models/realsense_gazebo_plugin -DCMAKE_BUILD_TYPE=Release -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin
+[69.557s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense_gazebo_plugin': /usr/bin/cmake --build /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense_gazebo_plugin -- -j28 -l28
+[69.631s] [ 33%] Building CXX object CMakeFiles/realsense_gazebo_plugin.dir/src/RealSensePlugin.cpp.o
+[69.631s] [ 66%] Building CXX object CMakeFiles/realsense_gazebo_plugin.dir/src/gazebo_ros_realsense.cpp.o
+[94.853s] [100%] Linking CXX shared library librealsense_gazebo_plugin.so
+[95.753s] [100%] Built target realsense_gazebo_plugin
+[95.768s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense_gazebo_plugin' returned '0': /usr/bin/cmake --build /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense_gazebo_plugin -- -j28 -l28
+[95.770s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense_gazebo_plugin': /usr/bin/cmake --install /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense_gazebo_plugin
+[95.777s] -- Install configuration: "Release"
+[95.777s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/lib/librealsense_gazebo_plugin.so
+[95.779s] -- Set runtime path of "/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/lib/librealsense_gazebo_plugin.so" to ""
+[95.779s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/include/
+[95.779s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/include//realsense_gazebo_plugin
+[95.779s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/include//realsense_gazebo_plugin/RealSensePlugin.h
+[95.779s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/include//realsense_gazebo_plugin/gazebo_ros_realsense.h
+[95.779s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/environment/library_path.sh
+[95.780s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/environment/library_path.dsv
+[95.780s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/share/ament_index/resource_index/package_run_dependencies/realsense_gazebo_plugin
+[95.781s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/share/ament_index/resource_index/parent_prefix_path/realsense_gazebo_plugin
+[95.782s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/environment/ament_prefix_path.sh
+[95.782s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/environment/ament_prefix_path.dsv
+[95.783s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/environment/path.sh
+[95.783s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/environment/path.dsv
+[95.783s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/local_setup.bash
+[95.783s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/local_setup.sh
+[95.783s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/local_setup.zsh
+[95.783s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/local_setup.dsv
+[95.783s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/package.dsv
+[95.783s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/share/ament_index/resource_index/packages/realsense_gazebo_plugin
+[95.783s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/cmake/ament_cmake_export_include_directories-extras.cmake
+[95.783s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/cmake/ament_cmake_export_libraries-extras.cmake
+[95.783s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/cmake/realsense_gazebo_pluginConfig.cmake
+[95.783s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/cmake/realsense_gazebo_pluginConfig-version.cmake
+[95.783s] -- Installing: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/package.xml
+[95.784s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense_gazebo_plugin' returned '0': /usr/bin/cmake --install /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense_gazebo_plugin

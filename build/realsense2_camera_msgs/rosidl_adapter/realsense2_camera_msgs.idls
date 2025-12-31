@@ -1,0 +1,5 @@
+/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense2_camera_msgs/rosidl_adapter/realsense2_camera_msgs:msg/IMUInfo.idl
+/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense2_camera_msgs/rosidl_adapter/realsense2_camera_msgs:msg/Extrinsics.idl
+/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense2_camera_msgs/rosidl_adapter/realsense2_camera_msgs:msg/Metadata.idl
+/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense2_camera_msgs/rosidl_adapter/realsense2_camera_msgs:msg/RGBD.idl
+/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/realsense2_camera_msgs/rosidl_adapter/realsense2_camera_msgs:srv/DeviceInfo.idl

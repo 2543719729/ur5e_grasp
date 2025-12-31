@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-d05c484f687fea1fb7de.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.2"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "gazebo_grasp_plugin_ros",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "gazebo_grasp_plugin_ros_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gazebo_grasp_plugin_ros_uninstall-Release-fd9666a561578f06a806.json",
+					"name" : "gazebo_grasp_plugin_ros_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "grasp_event_republisher::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-grasp_event_republisher-Release-714323cbbaefbb4ac1bf.json",
+					"name" : "grasp_event_republisher",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-2e0906ca19ff366c9336.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/gazebo_grasp_plugin_ros",
+		"source" : "/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/sim_models/gazebo_grasp_plugin_ros"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

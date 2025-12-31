@@ -1,0 +1,22 @@
+Consolidate compiler generated dependencies of target demo
+[100%] Built target demo
+-- Install configuration: "Release"
+-- Execute custom install script
+-- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control/lib/ur5e_gripper_control/demo
+-- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control/share/ur5e_gripper_control/launch/demo.launch.py
+-- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control/share/ur5e_gripper_control/config/target_pose_list.yaml
+-- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control/share/ament_index/resource_index/package_run_dependencies/ur5e_gripper_control
+-- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control/share/ament_index/resource_index/parent_prefix_path/ur5e_gripper_control
+-- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control/share/ur5e_gripper_control/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control/share/ur5e_gripper_control/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control/share/ur5e_gripper_control/environment/path.sh
+-- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control/share/ur5e_gripper_control/environment/path.dsv
+-- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control/share/ur5e_gripper_control/local_setup.bash
+-- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control/share/ur5e_gripper_control/local_setup.sh
+-- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control/share/ur5e_gripper_control/local_setup.zsh
+-- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control/share/ur5e_gripper_control/local_setup.dsv
+-- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control/share/ur5e_gripper_control/package.dsv
+-- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control/share/ament_index/resource_index/packages/ur5e_gripper_control
+-- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control/share/ur5e_gripper_control/cmake/ur5e_gripper_controlConfig.cmake
+-- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control/share/ur5e_gripper_control/cmake/ur5e_gripper_controlConfig-version.cmake
+-- Up-to-date symlink: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_control/share/ur5e_gripper_control/package.xml

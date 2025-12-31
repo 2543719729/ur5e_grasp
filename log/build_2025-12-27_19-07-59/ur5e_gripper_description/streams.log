@@ -1,0 +1,52 @@
+[0.050s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_gripper_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/ur5e_gripper_description -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description
+[0.789s] -- The C compiler identification is GNU 11.4.0
+[2.632s] -- The CXX compiler identification is GNU 11.4.0
+[3.948s] -- Detecting C compiler ABI info
+[4.318s] -- Detecting C compiler ABI info - done
+[4.324s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.324s] -- Detecting C compile features
+[4.324s] -- Detecting C compile features - done
+[4.327s] -- Detecting CXX compiler ABI info
+[4.721s] -- Detecting CXX compiler ABI info - done
+[4.728s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.728s] -- Detecting CXX compile features
+[4.729s] -- Detecting CXX compile features - done
+[4.732s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.893s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.964s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.994s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.080s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.081s] -- Added test 'lint_cmake' to check CMake code style
+[5.082s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.084s] -- Added test 'xmllint' to check XML markup files
+[5.086s] -- Configuring done
+[5.089s] -- Generating done
+[5.092s] -- Build files have been written to: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_gripper_description
+[5.095s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_gripper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/src/ur5e_gripper_description -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description
+[5.097s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_gripper_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_gripper_description -- -j28 -l28
+[5.128s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_gripper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_gripper_description -- -j28 -l28
+[5.140s] Invoking command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_gripper_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_gripper_description
+[5.152s] -- Install configuration: "Release"
+[5.152s] -- Execute custom install script
+[5.155s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ur5e_gripper_description/config/ur5e_gripper_controllers.yaml
+[5.163s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ur5e_gripper_description/launch/gazebo_ur5e_gripper.launch.py
+[5.171s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ur5e_gripper_description/launch/view_ur5e_gripper.launch.py
+[5.179s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ur5e_gripper_description/urdf/ur5e_gripper.urdf
+[5.187s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ur5e_gripper_description/urdf/ur5e_gripper.urdf.xacro
+[5.194s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ur5e_gripper_description/rviz/view_ur5e_gripper.rviz
+[5.203s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ament_index/resource_index/package_run_dependencies/ur5e_gripper_description
+[5.210s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ament_index/resource_index/parent_prefix_path/ur5e_gripper_description
+[5.217s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ur5e_gripper_description/environment/ament_prefix_path.sh
+[5.224s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ur5e_gripper_description/environment/ament_prefix_path.dsv
+[5.231s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ur5e_gripper_description/environment/path.sh
+[5.239s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ur5e_gripper_description/environment/path.dsv
+[5.247s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ur5e_gripper_description/local_setup.bash
+[5.254s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ur5e_gripper_description/local_setup.sh
+[5.261s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ur5e_gripper_description/local_setup.zsh
+[5.281s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ur5e_gripper_description/local_setup.dsv
+[5.281s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ur5e_gripper_description/package.dsv
+[5.286s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ament_index/resource_index/packages/ur5e_gripper_description
+[5.293s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ur5e_gripper_description/cmake/ur5e_gripper_descriptionConfig.cmake
+[5.300s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ur5e_gripper_description/cmake/ur5e_gripper_descriptionConfig-version.cmake
+[5.307s] -- Symlinking: /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/ur5e_gripper_description/share/ur5e_gripper_description/package.xml
+[5.316s] Invoked command in '/home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_gripper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/ur5e_gripper_description

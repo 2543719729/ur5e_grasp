@@ -1,0 +1,14 @@
+running develop
+running egg_info
+writing octo_bringup.egg-info/PKG-INFO
+writing dependency_links to octo_bringup.egg-info/dependency_links.txt
+writing entry points to octo_bringup.egg-info/entry_points.txt
+writing requirements to octo_bringup.egg-info/requires.txt
+writing top-level names to octo_bringup.egg-info/top_level.txt
+reading manifest file 'octo_bringup.egg-info/SOURCES.txt'
+writing manifest file 'octo_bringup.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/install/octo_bringup/lib/python3.10/site-packages/octo-bringup.egg-link (link to .)
+
+Installed /home/ubuntu/Documents/grasp/ros2_moveit2_ur5e_grasp/build/octo_bringup
+running symlink_data

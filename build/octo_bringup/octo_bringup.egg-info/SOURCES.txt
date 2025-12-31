@@ -1,0 +1,12 @@
+package.xml
+setup.cfg
+setup.py
+launch/octomap.launch.py
+octo_bringup.egg-info/PKG-INFO
+octo_bringup.egg-info/SOURCES.txt
+octo_bringup.egg-info/dependency_links.txt
+octo_bringup.egg-info/entry_points.txt
+octo_bringup.egg-info/requires.txt
+octo_bringup.egg-info/top_level.txt
+octo_bringup.egg-info/zip-safe
+resource/octo_bringup
